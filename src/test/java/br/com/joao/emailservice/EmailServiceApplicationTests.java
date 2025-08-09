@@ -1,4 +1,4 @@
-package br.com.joao.email_service;
+package br.com.joao.emailservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
